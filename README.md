@@ -1,4 +1,3 @@
-```markdown
 # Text Converter Hub — Micro‑SaaS v0.1
 
 Text Converter Hub — это модульный Micro‑SaaS сервис для детерминированных текстовых преобразований.  
@@ -147,6 +146,3 @@ tests/
 ## 📄 Лицензия
 
 MIT
-```
-
----
