@@ -1,5 +1,3 @@
-## 📄 **README.md**
-
 ```markdown
 # Text Converter Hub — Micro‑SaaS v0.1
 
